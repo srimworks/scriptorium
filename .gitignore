@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# Editor metadata (IMPORTANT: NEVER ignore /.kiro — required by Kiroween 2026 Official Rules!)
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# Local env files
+.env
+.env.*

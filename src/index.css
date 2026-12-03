@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-abyss: #07080C;
+  --surface-crypt: #0E1118;
+  --surface-reliquary: #151A24;
+  --surface-altar: #1E2533;
+  --brass-gold: #D4AF37;
+  --brass-dim: #8A6F24;
+  --spectral-emerald: #2AF598;
+  --arcane-violet: #9D4EDD;
+  --hellfire-amber: #FF9E00;
+  --blood-crimson: #FF3366;
+  --ink-primary: #E6E9F2;
+  --ink-secondary: #9CA6BA;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: var(--surface-abyss);
+    color: var(--ink-primary);
+    font-family: 'Sora', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(212, 175, 55, 0.35) rgba(14, 17, 24, 0.8);
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: rgba(14, 17, 24, 0.9);
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.35);
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 175, 55, 0.65);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--spectral-emerald);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.reliquary-panel {
+  background: linear-gradient(180deg, rgba(21, 26, 36, 0.92) 0%, rgba(14, 17, 24, 0.96) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+}
+
+.reliquary-button {
+  background: linear-gradient(180deg, rgba(30, 37, 51, 0.95) 0%, rgba(17, 21, 30, 0.98) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.reliquary-button:hover:not(:disabled) {
+  border-color: rgba(42, 245, 152, 0.65);
+  box-shadow: 0 0 20px rgba(42, 245, 152, 0.16);
+  transform: translateY(-1px);
+}
+
+.reliquary-button:active:not(:disabled) {
+  transform: translateY(0px) scale(0.98);
+}

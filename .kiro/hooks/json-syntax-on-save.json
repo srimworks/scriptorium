@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Validate JSON config files on save",
+      "trigger": "PostFileSave",
+      "matcher": "\\.json$",
+      "action": {
+        "type": "command",
+        "command": "node -e \"const fs=require('fs'); JSON.parse(fs.readFileSync('package.json','utf8')); JSON.parse(fs.readFileSync('tsconfig.json','utf8'));\""
+      }
+    }
+  ]
+}
